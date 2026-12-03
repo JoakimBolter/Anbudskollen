@@ -1,0 +1,63 @@
+.competitor-award-detail { display: grid; gap: 1.25rem; }
+.ce-detail-heading { display: flex; justify-content: space-between; gap: 1.25rem; align-items: flex-start; }
+.ce-detail-heading h2 { font-size: 1.5rem; line-height: 1.4; margin: .75rem 0; }
+.ce-detail-heading .table-buyer { display: inline-flex; gap: .5rem; align-items: center; }
+.ce-detail-tools { display: flex; gap: .5rem; flex-wrap: wrap; flex-shrink: 0; }
+.ce-award-metrics { display: grid; grid-template-columns: 1.4fr .8fr 1fr; border: 1px solid var(--border); border-radius: .75rem; background: #f7faf9; }
+.ce-award-metrics > div { padding: 1.15rem; display: flex; flex-direction: column; gap: .3rem; }
+.ce-award-metrics > div + div { border-left: 1px solid var(--border); }
+.ce-award-metrics span { font-size: .875rem; color: #536575; }
+.ce-award-metrics strong { font-size: 1.45rem; font-weight: 720; letter-spacing: -.025em; color: #20394c; }
+.ce-award-metrics small { font-size: .8rem; color: #536575; line-height: 1.5; }
+.ce-critical-note { display: flex; align-items: flex-start; gap: .6rem; font-size: .875rem; line-height: 1.65; color: #566875; margin: 0; }
+.ce-critical-note svg { flex-shrink: 0; margin-top: .2rem; }
+.ce-detail-tabs { border-bottom: 1px solid var(--border); overflow-x: auto; }
+.ce-detail-tabs button { white-space: nowrap; }
+.ce-tab-content { display: grid; gap: 1.5rem; }
+.ce-tab-content h3 { font-size: 1.05rem; margin: 0 0 .4rem; }
+.ce-tab-content > p { font-size: 1rem; line-height: 1.65; margin: 0; }
+.ce-facts { margin: 0; }
+.ce-facts dd { overflow-wrap: anywhere; }
+.ce-facts dd small { display: block; margin-top: .25rem; font-weight: 400; color: #667789; font-size: .8rem; }
+.ce-section-heading { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin-bottom: .6rem; }
+.ce-section-heading > span { font-size: .85rem; color: #667789; }
+.ce-lot-winner { display: block; margin: .25rem 0; text-align: left; }
+.ce-next-step { padding: 1.25rem; border-radius: .75rem; border: 1px solid #d5e5dd; background: #f1f8f4; display: flex; gap: 1rem; align-items: center; }
+.ce-next-step > div { display: flex; gap: .8rem; align-items: flex-start; }
+.ce-next-step svg { color: #137c5b; flex-shrink: 0; margin-top: .15rem; }
+.ce-next-step p { font-size: .9375rem; line-height: 1.6; margin: 0; }
+.ce-next-step .button { flex-shrink: 0; }
+.ce-source-list { display: grid; gap: .75rem; }
+.ce-source-list article { display: flex; align-items: flex-start; flex-wrap: wrap; gap: .8rem; border: 1px solid var(--border); border-radius: .65rem; padding: 1rem; }
+.ce-source-list article > svg { color: #137c5b; margin-top: .2rem; }
+.ce-source-list article > div { flex: 1; min-width: 180px; }
+.ce-source-list p { font-size: .9375rem; margin: .4rem 0; line-height: 1.6; }
+.ce-source-list small { font-size: .8rem; color: #667789; }
+.ce-source-list .source-link { width: 100%; padding-left: 1.9rem; font-size: .875rem; }
+.ce-profile-evidence { margin: 1.5rem 0; overflow: hidden; }
+.ce-evidence-header { display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem 1.4rem; border-bottom: 1px solid var(--border); }
+.ce-evidence-header h3 { font-size: 1.1rem; margin: 0 0 .4rem; }
+.ce-evidence-header p { color: #617488; font-size: .9375rem; line-height: 1.65; margin: 0; }
+.ce-evidence-content { padding: 1.25rem 1.4rem; display: grid; gap: 1rem; }
+.ce-evidence-status { display: flex; gap: .5rem; flex-wrap: wrap; }
+.ce-contract-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.ce-contract-card { border: 1px solid var(--border); border-radius: .7rem; padding: 1.15rem; display: grid; gap: .7rem; align-content: start; }
+.ce-contract-card h4 { font-size: 1rem; line-height: 1.6; margin: 0; }
+.ce-contract-card .ce-contract-title { color: #203e53; font-weight: 650; text-align: left; border: 0; background: none; padding: 0; cursor: pointer; }
+.ce-contract-card .ce-contract-title:hover { text-decoration: underline; }
+.ce-contract-card dl { display: grid; grid-template-columns: 1fr 1fr; margin: 0; gap: .7rem; }
+.ce-contract-card dt { font-size: .8rem; color: #607487; margin-bottom: .15rem; }
+.ce-contract-card dd { font-size: .875rem; margin: 0; font-weight: 600; }
+.ce-contract-card .button { justify-self: start; }
+.ce-framework-note { font-size: .875rem; line-height: 1.65; margin: 0; color: #617488; }
+.ce-record-detail { display: grid; gap: 1rem; }
+.ce-record-detail h2 { font-size: 1.4rem; margin: 0; }
+.ce-record-detail > p { font-size: 1rem; line-height: 1.7; margin: 0; }
+.ce-record-detail dl { margin: 0; }
+.ce-evidence-more { justify-self: start; }
+.ce-buyer-next { padding: 1.25rem 1.4rem; border-top: 1px solid var(--border); background: #f8fafc; }
+.ce-buyer-next h3 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.ce-buyer-next p { font-size: .9375rem; color: #617488; margin: 0 0 1rem; line-height: 1.65; }
+.ce-buyer-next-list { display: flex; gap: .5rem; flex-wrap: wrap; }
+@media (max-width: 900px) { .ce-detail-heading, .ce-next-step { flex-direction: column; } .ce-award-metrics { grid-template-columns: 1fr 1fr; } .ce-award-metrics > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--border); } .ce-award-metrics > div:nth-child(2) { border-left: 0; } }
+@media (max-width: 600px) { .ce-contract-grid { grid-template-columns: 1fr; } .ce-evidence-header { flex-direction: column; } .ce-award-metrics strong { font-size: 1.15rem; } .ce-award-metrics > div { padding: .8rem; } .ce-detail-heading h2 { font-size: 1.2rem; } .ce-evidence-header, .ce-evidence-content, .ce-buyer-next { padding: 1rem; } }

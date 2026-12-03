@@ -1,0 +1,20 @@
+.organisation-evidence { margin: 20px 0; padding: 18px 20px; border: 1px solid #dfe7ed; border-radius: 10px; background: #fff; }
+.organisation-evidence-heading { display: flex; align-items: center; gap: 12px; }
+.organisation-evidence-icon { display: grid; place-items: center; width: 39px; height: 39px; flex-shrink: 0; border-radius: 8px; color: #4a6784; background: #eef4fa; }
+.organisation-evidence-heading > div { flex: 1; }
+.organisation-evidence-heading h3 { font-size: 1rem; font-weight: 600; }
+.organisation-evidence-heading p { margin-top: 3px; color: #70828f; font-size: .875rem; }
+.organisation-evidence-content { margin-top: 17px; padding-top: 17px; border-top: 1px solid #e8edf1; color: #536e80; font-size: .875rem; }
+.organisation-evidence-match, .organisation-evidence-notice { display: flex; gap: 8px; align-items: flex-start; line-height: 1.65; }
+.organisation-evidence-match > svg, .organisation-evidence-notice > svg { margin-top: 3px; }
+.organisation-evidence-match { color: #3d6957; }
+.organisation-evidence-notice { color: #8d5d30; }
+.organisation-evidence-record { display: grid; gap: 13px; margin-top: 17px; padding: 16px; border: 1px solid #e1e9ee; border-radius: 8px; background: #f9fbfc; }
+.organisation-evidence-record h4 { color: #345065; font-size: 1rem; font-weight: 600; }
+.organisation-evidence-record dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px 20px; margin: 0; }
+.organisation-evidence-record dt { color: #738592; font-size: .8125rem; }
+.organisation-evidence-record dd { margin: 4px 0 0; color: #334d60; font-size: .875rem; }
+.organisation-evidence-lei { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.organisation-evidence-name-note, .organisation-evidence-note { margin-top: 10px; color: #697e8c; font-size: .875rem; line-height: 1.65; }
+.organisation-evidence-attribution { margin-top: 11px; color: #7a8b97; font-size: .8125rem; }
+@media(max-width:680px) { .organisation-evidence-heading { flex-wrap: wrap; } .organisation-evidence-heading > div { flex-basis: calc(100% - 55px); } .organisation-evidence-heading > button { margin-left: 51px; } .organisation-evidence-record dl { grid-template-columns: 1fr; } }
